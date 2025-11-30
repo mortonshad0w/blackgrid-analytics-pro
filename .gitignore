@@ -1,0 +1,80 @@
+# ===============================
+# Django / Python
+# ===============================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables
+.env
+.env.local
+.env.*
+
+# Virtual environment
+venv/
+env/
+ENV/
+
+# Django stuff
+db.sqlite3
+media/
+staticfiles/
+static/
+
+# Migrations (optional—keep if you want them tracked)
+# **Uncomment the next line only if you DON’T want migration files tracked**
+# */migrations/*.py
+# !*/migrations/__init__.py
+
+# Logs
+*.log
+logs/
+debug.log
+
+# Cache
+*.cache
+*.pot
+*.mo
+
+# Byte-compiled
+*.so
+
+# ===============================
+# Blackgrid Analytics Pro — Custom
+# ===============================
+
+# Uploaded datasets (CSV, JSON, Excel)
+datasets/
+uploads/
+data_ingestion/
+
+# Auto-generated schema files
+schemas/
+tmp/
+temp/
+
+# Model export files
+models/
+exports/
+reports/
+
+# ===============================
+# IDE & OS files
+# ===============================
+
+# VSCode
+.vscode/
+
+# PyCharm
+.idea/
+
+# Windows + macOS system files
+Thumbs.db
+.DS_Store
+
+# ===============================
+# Node / Frontend (if you add React/Vite later)
+# ===============================
+node_modules/
+dist/
+build/
