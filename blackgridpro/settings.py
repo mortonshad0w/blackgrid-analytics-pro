@@ -41,7 +41,7 @@ INSTALLED_APPS = [
     'django.contrib.staticfiles',
 
     #3rd party
-    'rest_frameworl',
+    'rest_framework',
     'corsheaders',
 
     # local apps
